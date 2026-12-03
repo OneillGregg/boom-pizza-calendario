@@ -207,7 +207,7 @@ document.getElementById('dias').addEventListener('click', async e => {
 });
 // ---- cambios anotados en el calendario
 // Dos modos: Supabase (web propia, sin iniciar sesión) o la base de datos de claude.ai
-const SUPA = {url: '__SUPA_URL__', key: '__SUPA_KEY__'};
+const SUPA = {url: 'https://mcgjfxztopxjekteyjnj.supabase.co', key: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im1jZ2pmeHp0b3B4amVrdGV5am5qIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTE4MDYzMzQsImV4cCI6MjEwNzM4MjMzNH0.65X4obM2UKfYugcxLWfzyE_J5CcflivWUKYhmG0Xdgk'};
 const MODO_SUPA = /^https:\/\//.test(SUPA.url);
 let DB = null, US = null, YO = null, PUEDO = null, ADMIN = false;
 const NOTAS = {};
